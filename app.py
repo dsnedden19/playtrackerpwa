@@ -22,15 +22,15 @@ def saved_games():
 # -------------------------
 plays_by_category = {
     "Man Offense": [
-        "2 High", "4 High", "4 High Box", "4 Low", "5 out", "Boston", "Box", "Celtic", "Chin",
+        "2 High", "4 High", "4 High Box", "4 Low", "5 out", "Boston", "Box", "Celtic", "Chin", "Down"
         "Duke", "Hi Low", "Jersey", "Muchilla", "Nova", "NY",
-        "Oregon", "Power", "Rub", "Texas", "Through", "Transition"
+        "Oregon", "Power", "Rub", "Stack", "Texas", "Through", "Transition"
     ],
     "Zone Offense": [
         "14", "32", "5 out","Chin", "Hi Low", "Hope", "Horns", "Kentucky",  "Michigan", "NY", "Overload",  "Power", "Sparkle", "Triangle"
     ],
     "Blob": [
-        "Box", "J", "K", "L", "O", "Strong", "Weak", "Weak Rev", "X"
+        "Box", "J", "K", "L", "O", "Strong", "Uconn", "Weak", "Weak Rev", "X"
     ],
     "Slob": [
         "Atlanta", "Irish", "Slice", "Vegas"
