@@ -22,7 +22,7 @@ def saved_games():
 # -------------------------
 plays_by_category = {
     "Man Offense": [
-        "2 High", "4 High", "4 High Box", "4 Low", "5 out", "Boston", "Box", "Celtic", "Chin", "Down"
+        "2 High", "4 High", "4 High Box", "4 Low", "5 out", "Boston", "Box", "Celtic", "Chin", "Down",
         "Duke", "Hi Low", "Jersey", "Muchilla", "Nova", "NY",
         "Oregon", "Power", "Rub", "Stack", "Texas", "Through", "Transition"
     ],
